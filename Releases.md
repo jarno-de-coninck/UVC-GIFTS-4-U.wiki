@@ -37,4 +37,4 @@ We release **on the Tuesday morning after a sprint ends**. Monday is for the spr
 6. Tag the release on `master` (e.g. `v1.2.0`) and write short release notes listing the closed issues.
 
 ## Hotfixes
-Look at our Branching Strategy wiki page.
+Look at our [[Branching Strategy]] wiki page.
