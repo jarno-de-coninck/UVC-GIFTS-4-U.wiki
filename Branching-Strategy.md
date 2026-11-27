@@ -2,6 +2,12 @@
 
 We use **Git Flow**, plus a `products` branch for diagram deliverables (UML etc.).
 
+Pros:
+- Cleaner separation between production code and development code.
+
+Cons:
+- Slower development
+
 ## Branches
 
 | Branch      | Branches off | Merges into            | Purpose                          |
