@@ -3,10 +3,15 @@
 We use **Git Flow**, plus a `products` branch for diagram deliverables (UML etc.).
 
 Pros:
+- Master branch is always stable.
+- Hotfixes are possible without bringing new 'develop' code into master.
 - Cleaner separation between production code and development code.
+- Fixed moments for releases.
 
 Cons:
-- Slower development
+- Slower development.
+- More setup work.
+- More Github Actions tests.
 
 ## Branches
 
