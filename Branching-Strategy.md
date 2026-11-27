@@ -12,6 +12,7 @@ Cons:
 - Slower development.
 - More setup work.
 - More Github Actions tests.
+- Fewer release moments (overall).
 
 ## Branches
 
