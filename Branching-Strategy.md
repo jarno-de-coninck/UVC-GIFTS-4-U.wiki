@@ -14,6 +14,50 @@ Cons:
 - More Github Actions tests.
 - Fewer release moments (overall).
 
+---
+
+```mermaid
+%%{init: { 'gitGraph': { 'mainBranchName': 'master', 'showCommitLabel': true } }}%%
+gitGraph
+    commit id: "Initial release" tag: "v1.0.0"
+
+    branch develop
+    checkout develop
+    commit id: "Setup develop"
+
+    branch feature/42-user-login
+    checkout feature/42-user-login
+    commit id: "Login form"
+    commit id: "Login validation"
+    checkout develop
+    merge feature/42-user-login id: "PR #42 (2 approvals)"
+
+    branch products
+    checkout products
+    commit id: "UML class diagram"
+    commit id: "Sequence diagram"
+    checkout develop
+    merge products id: "PR diagrams"
+
+    checkout master
+    branch hotfix/1.0.1
+    checkout hotfix/1.0.1
+    commit id: "Urgent fix"
+    checkout master
+    merge hotfix/1.0.1 tag: "v1.0.1"
+    checkout develop
+    merge hotfix/1.0.1 id: "Hotfix into develop"
+
+    branch release/1.1.0
+    checkout release/1.1.0
+    commit id: "Bump version"
+    commit id: "Release fixes"
+    checkout master
+    merge release/1.1.0 tag: "v1.1.0"
+    checkout develop
+    merge release/1.1.0 id: "Release into develop"
+```
+
 ## Branches
 
 | Branch      | Branches off | Merges into            | Purpose                          |
