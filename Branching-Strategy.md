@@ -72,7 +72,7 @@ gitGraph
 ## Rules
 
 - Never commit directly to `master` or `develop`; always use a Pull Request.
-- PRs into `develop` and `master` need **2 approvals**. Don't approve your own PR.
+- PRs into `develop` and `master` need **1 approval**. Don't approve your own PR.
 - Diagrams go on `products` and reach `master` via `develop` and a release.
 - Delete `feature/*`, `release/*` and `hotfix/*` branches after merging.
 - Every merge into `master` gets a version tag (`vMAJOR.MINOR.PATCH`).
